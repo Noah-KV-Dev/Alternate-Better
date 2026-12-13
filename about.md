@@ -1,0 +1,2 @@
+Redirects Player 2 inputs to Player 1 when playing a 2-player level outside of dual mode, allowing you to alternate inputs with both keys. Once you enter a dual portal, Player 1 and Player 2 behave normally.
+This does not change game physics at all, so i assume this mod is allowed to use, its lowkey just a fix mod, to be honest.
