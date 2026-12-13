@@ -1,5 +1,5 @@
-#include <geode/geode.hpp>
-#include <geode/modify/gjbasegamelayer.hpp>
+#include <Geode/Geode.hpp>
+#include <Geode/modify/GJBaseGameLayer.hpp>
 
 using namespace geode::prelude;
 
