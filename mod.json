@@ -6,16 +6,12 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "noah.alternate-better",
+	"id": "noah-kv-dev.alternate-better",
 	"name": "Alternate Better",
 	"version": "v1.0.0",
 	"developer": "Noah",
-	"description": "Alternate in two player levels, with player 1 and player 2 inputs when not in dual",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
-	}
+	"description": "Redirects Player 2 inputs to Player 1 in 2-player levels when not in dual mode.",
 	"links": {
-		"source": "https://github.com/Noah-KV-Dev/Alternate-Better"
+		"source": "https://github.com"
 	}
-	
 }
